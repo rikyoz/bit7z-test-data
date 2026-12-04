@@ -1,2 +1,5 @@
 # Avoid line ending conversion of italy.svg
 test_filesystem/italy.svg eol=lf
+
+# Shell scripts must keep LF line endings, also in a Windows checkout
+test_archives/detection/appimage/build.sh eol=lf
