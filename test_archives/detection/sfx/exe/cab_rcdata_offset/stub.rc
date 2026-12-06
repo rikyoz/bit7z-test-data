@@ -1,0 +1,4 @@
+// The only RCDATA resource, so 7-Zip selects it as the main subfile of the executable.
+// CMake makes payload.bin in the build folder (filler data, then the CAB archive),
+// and the resource compiler finds it in the include directories of the target.
+1 RCDATA "payload.bin"
