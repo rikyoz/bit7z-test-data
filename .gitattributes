@@ -7,3 +7,4 @@ test_archives/detection/hybrid/build.sh eol=lf
 test_archives/detection/bridge/build.sh eol=lf
 test_archives/detection/sfx/exe/signed/build.sh eol=lf
 test_archives/extraction/corrupted/build.sh eol=lf
+test_archives/extraction/nested/build.sh eol=lf
